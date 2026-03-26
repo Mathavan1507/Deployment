@@ -12,7 +12,7 @@ services:
 
   spring-app:
     build:
-      context: ./backend
+      context: .
       dockerfile: Dockerfile
     container_name: spring-container
     ports:
